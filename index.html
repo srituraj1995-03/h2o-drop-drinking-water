@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0284c7">
+  <title>H2O Drop Drinking Water — Lucknow</title>
+  <meta name="description" content="Pure RO drinking water jar delivery in Lucknow. Same-day doorstep delivery.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#123047; --blue:#0284c7; --cyan:#06b6d4; --pale:#effcff; --line:#cdeaf1; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:"Manrope",sans-serif; color:var(--ink); background:#f7fcfd; }
+    button,input,textarea { font:inherit; }
+    button,a { cursor:pointer; }
+    .announcement { background:linear-gradient(90deg,#0369a1,#06b6d4,#10b981); color:white; text-align:center; font-size:13px; font-weight:800; padding:9px 16px; }
+    header { position:sticky; top:0; z-index:30; background:rgba(255,255,255,.94); backdrop-filter:blur(12px); border-bottom:1px solid #e4f2f5; }
+    .nav { max-width:1120px; height:72px; margin:auto; padding:0 20px; display:flex; align-items:center; justify-content:space-between; }
+    .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); }
+    .brand-mark { width:44px; height:44px; border-radius:14px; display:grid; place-items:center; background:linear-gradient(135deg,#0ea5e9,#22d3ee); color:white; box-shadow:0 8px 20px #0891b235; }
+    .brand-mark svg { width:25px; }
+    .brand strong { display:block; font-size:18px; }
+    .brand small { display:block; color:#0e7490; margin-top:2px; }
+    .nav-actions { display:flex; gap:8px; }
+    .btn { border:0; border-radius:12px; padding:11px 15px; font-weight:800; transition:.2s; }
+    .btn:hover { transform:translateY(-1px); }
+    .btn-sky { background:var(--blue); color:white; }
+    .btn-white { background:white; color:#047857; border:1px solid #99f6e4; }
+    .btn-amber { background:#fbbf24; color:#422006; }
+    .cart-count { display:inline-grid; place-items:center; min-width:22px; height:22px; margin-left:4px; border-radius:999px; background:white; color:#0369a1; }
+    .container { max-width:1120px; margin:auto; padding:0 20px; }
+    .hero { position:relative; overflow:hidden; background:linear-gradient(135deg,#edfaff,#effef8); }
+    .hero-grid { min-height:500px; display:grid; grid-template-columns:1.08fr .92fr; align-items:center; gap:44px; padding-top:50px; padding-bottom:50px; }
+    .pill { display:inline-block; padding:7px 12px; border:1px solid #bae6fd; border-radius:999px; background:white; color:#0369a1; font-size:12px; font-weight:800; }
+    h1 { max-width:650px; margin:18px 0 14px; font-size:48px; line-height:1.08; letter-spacing:-2px; }
+    .hero-copy { max-width:590px; color:#536b78; line-height:1.75; }
+    .hero-actions { display:flex; gap:10px; margin-top:24px; flex-wrap:wrap; }
+    .hero-actions .btn { padding:14px 18px; text-decoration:none; }
+    .hero-card { border:1px solid white; background:rgba(255,255,255,.8); border-radius:28px; box-shadow:0 24px 60px #2563eb18; padding:18px; text-align:center; transform:rotate(1deg); }
+    .hero-art { height:330px; border-radius:22px; display:grid; place-items:center; background:linear-gradient(145deg,#38bdf8,#22d3ee 58%,#34d399); }
+    .hero-art svg { width:190px; color:white; filter:drop-shadow(0 18px 16px #0369a155); }
+    .hero-card p { margin:12px 0 3px; font-weight:800; }
+    .hero-card small { color:#64748b; }
+    section { padding:68px 0; }
+    .section-head { display:flex; justify-content:space-between; align-items:end; gap:18px; margin-bottom:24px; }
+    .section-head h2 { margin:0 0 6px; font-size:32px; letter-spacing:-1px; }
+    .section-head p { margin:0; color:#64748b; }
+    .grid { display:grid; gap:18px; }
+    .products { grid-template-columns:repeat(3,1fr); }
+    .card { background:white; border:1px solid #dceff3; border-radius:22px; box-shadow:0 12px 30px #0f172a09; }
+    .product-card { padding:16px; display:flex; flex-direction:column; min-height:330px; }
+    .product-art { height:170px; border-radius:16px; display:grid; place-items:center; background:linear-gradient(145deg,#e0f7ff,#ccfbf1); position:relative; overflow:hidden; }
+    .product-art svg { width:90px; color:#0891b2; }
+    .badge { position:absolute; top:10px; left:10px; border-radius:999px; padding:6px 9px; background:#fde68a; color:#78350f; font-size:11px; font-weight:800; }
+    .product-card h3 { margin:14px 0 5px; font-size:17px; }
+    .product-card .meta { color:#64748b; font-size:12px; }
+    .product-foot { margin-top:auto; padding-top:14px; display:flex; justify-content:space-between; align-items:center; }
+    .price { font-size:24px; font-weight:800; color:#0369a1; }
+    .plans { grid-template-columns:repeat(3,1fr); }
+    .plan { padding:24px; border:2px solid #dbeafe; }
+    .plan.featured { border-color:#818cf8; transform:translateY(-6px); }
+    .plan h3 { font-size:21px; margin:14px 0 4px; }
+    .plan-sub { color:#64748b; font-size:12px; }
+    .plan-price { color:#4f46e5; font-size:26px; font-weight:800; margin:18px 0; }
+    .plan ul { min-height:72px; list-style:none; padding:0; color:#475569; font-size:13px; line-height:1.9; }
+    .plan .btn { width:100%; }
+    .areas { background:#ecfeff; border-color:#a5f3fc; }
+    .area-list { display:flex; flex-wrap:wrap; gap:9px; }
+    .area { border-radius:999px; background:white; border:1px solid #a5f3fc; padding:8px 12px; font-size:12px; font-weight:800; }
+    footer { background:#102a3a; color:#b9cad3; padding:30px 20px; }
+    .footer-inner { max-width:1120px; margin:auto; display:flex; justify-content:space-between; gap:20px; }
+    .footer-inner strong { color:white; }
+    .drawer { position:fixed; inset:0; z-index:50; display:none; }
+    .drawer.open { display:block; }
+    .drawer-backdrop { position:absolute; inset:0; background:#0f172a70; backdrop-filter:blur(4px); }
+    .drawer-panel { position:absolute; right:0; top:0; width:min(430px,100%); height:100%; background:white; box-shadow:-20px 0 50px #0f172a30; display:flex; flex-direction:column; }
+    .drawer-head { display:flex; justify-content:space-between; align-items:center; padding:18px; color:white; background:linear-gradient(90deg,#0284c7,#06b6d4); }
+    .drawer-head h2 { margin:0; font-size:18px; }
+    .drawer-body { flex:1; overflow:auto; padding:18px; }
+    .drawer-foot { border-top:1px solid #e2e8f0; padding:16px; background:#f8fafc; }
+    .cart-row { display:flex; justify-content:space-between; align-items:center; padding:12px; border:1px solid #e2e8f0; border-radius:14px; margin-bottom:8px; }
+    .qty { display:flex; align-items:center; gap:8px; }
+    .qty button { width:28px; height:28px; border:0; border-radius:8px; background:#e0f2fe; font-weight:800; }
+    .totals { margin-bottom:12px; font-size:14px; }
+    .totals div { display:flex; justify-content:space-between; margin:7px 0; }
+    .checkout-form { display:grid; gap:8px; }
+    .checkout-form input { border:1px solid #cbd5e1; border-radius:10px; padding:11px; width:100%; }
+    .admin-panel { width:min(680px,100%); }
+    .admin-head { background:linear-gradient(90deg,#f59e0b,#f97316); color:#422006; }
+    .admin-section { border:1px solid #e2e8f0; border-radius:16px; padding:14px; margin-bottom:12px; }
+    .admin-section h3 { margin:0 0 12px; font-size:14px; }
+    .form-grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+    .admin-section input { width:100%; border:1px solid #cbd5e1; border-radius:9px; padding:10px; }
+    .admin-section textarea { width:100%; min-height:70px; border:1px solid #cbd5e1; border-radius:9px; padding:10px; resize:vertical; }
+    .admin-section .btn { margin-top:8px; width:100%; }
+    .admin-list { display:grid; gap:7px; margin-top:10px; }
+    .admin-row { display:flex; justify-content:space-between; align-items:center; gap:8px; border-radius:9px; background:#f8fafc; border:1px solid #e2e8f0; padding:9px; font-size:12px; }
+    .delete { border:0; background:#ffe4e6; color:#be123c; border-radius:8px; padding:6px 8px; font-weight:800; }
+    .toast { position:fixed; z-index:80; bottom:20px; left:50%; transform:translateX(-50%) translateY(20px); background:#0f172a; color:white; border-radius:999px; padding:10px 16px; font-size:12px; opacity:0; pointer-events:none; transition:.25s; }
+    .toast.show { opacity:1; transform:translateX(-50%) translateY(0); }
+    @media (max-width:800px) {
+      h1 { font-size:38px; }
+      .hero-grid { grid-template-columns:1fr; padding-top:36px; }
+      .hero-card { max-width:430px; width:100%; margin:auto; }
+      .products,.plans { grid-template-columns:1fr; }
+      .plan.featured { transform:none; }
+      .section-head { align-items:start; flex-direction:column; }
+      .footer-inner { flex-direction:column; }
+    }
+    @media (max-width:480px) {
+      .nav { height:68px; }
+      .brand small { display:none; }
+      .nav-actions .btn { padding:9px 10px; }
+      h1 { font-size:32px; letter-spacing:-1px; }
+      section { padding:48px 0; }
+      .form-grid { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="announcement" id="announcement">Same-Day RO Water Delivery in Lucknow • ₹500 Refundable Deposit • WhatsApp to Order</div>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="#">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.7S5.5 9.8 5.5 15a6.5 6.5 0 0013 0C18.5 9.8 12 2.7 12 2.7zm0 15.6a3.3 3.3 0 01-3.3-3.3c0-1.5 1.5-4.1 3.3-6.3 1.8 2.2 3.3 4.8 3.3 6.3A3.3 3.3 0 0112 18.3z"/></svg></span>
+        <span><strong id="brandName">H2O Drop</strong><small id="tagline">Pure RO Water • Lucknow</small></span>
+      </a>
+      <div class="nav-actions">
+        <button class="btn btn-amber" onclick="openAdmin()">Customize</button>
+        <button class="btn btn-sky" onclick="openCart()">Cart <span class="cart-count" id="cartCount">0</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill">5-Stage RO + UF + UV Purified</span>
+          <h1 id="heroTitle">Pure, Safe Drinking Water Delivered to Your Doorstep</h1>
+          <p class="hero-copy" id="heroSubtitle">Hygienic 20L sealed RO jars for homes, offices, clinics and events across Lucknow.</p>
+          <div class="hero-actions">
+            <a class="btn btn-sky" href="#products">Order Water Jars</a>
+            <button class="btn btn-white" onclick="whatsappGeneral()">WhatsApp Order</button>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-art">
+            <svg viewBox="0 0 64 64" fill="currentColor"><path d="M32 6C32 6 14 26 14 39a18 18 0 0036 0C50 26 32 6 32 6zm0 45a12 12 0 01-12-12c0-5.4 6.2-15 12-22.2C37.8 24 44 33.6 44 39a12 12 0 01-12 12z"/><path d="M26 38a6 6 0 006 6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+          </div>
+          <p>100% Hygienic &amp; Lab Tested</p><small>Ideal TDS • Tamper-Proof Seal</small>
+        </div>
+      </div>
+    </section>
+
+    <section id="products"><div class="container">
+      <div class="section-head"><div><h2>Products &amp; Rates</h2><p>Choose a jar and add it to your cart.</p></div></div>
+      <div class="grid products" id="productGrid"></div>
+    </div></section>
+
+    <section id="plans"><div class="container">
+      <div class="section-head"><div><h2>Subscription Plans</h2><p>Regular supply for homes and offices.</p></div></div>
+      <div class="grid plans" id="planGrid"></div>
+    </div></section>
+
+    <section id="areas"><div class="container">
+      <div class="card areas" style="padding:28px"><div class="section-head"><div><h2>Delivery Areas in Lucknow</h2><p>Doorstep delivery across major localities.</p></div></div><div class="area-list" id="areaList"></div></div>
+    </div></section>
+  </main>
+
+  <footer><div class="footer-inner"><div><strong id="footerBrand">H2O Drop Drinking Water</strong><br><small>Lucknow, Uttar Pradesh</small></div><div><button class="btn btn-white" onclick="whatsappGeneral()">WhatsApp Order</button></div></div></footer>
+
+  <div class="drawer" id="cartDrawer">
+    <div class="drawer-backdrop" onclick="closeCart()"></div>
+    <div class="drawer-panel">
+      <div class="drawer-head"><h2>Your Order</h2><button class="btn" onclick="closeCart()">Close</button></div>
+      <div class="drawer-body" id="cartItems"></div>
+      <div class="drawer-foot">
+        <div class="totals"><div><span>Items Total</span><strong id="cartSubtotal">₹0</strong></div><div><span>Refundable Deposit</span><strong id="cartDeposit">₹0</strong></div><div style="font-size:17px"><span>Grand Total</span><strong id="cartTotal">₹0</strong></div></div>
+        <div class="checkout-form"><input id="customerName" placeholder="Your Name"><input id="customerArea" placeholder="Address / Area in Lucknow"><button class="btn" style="background:#10b981;color:white" onclick="checkout()">Order on WhatsApp</button></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="drawer" id="adminDrawer">
+    <div class="drawer-backdrop" onclick="closeAdmin()"></div>
+    <div class="drawer-panel admin-panel">
+      <div class="drawer-head admin-head"><div><h2>Website Customizer</h2><small>Saved on this browser</small></div><button class="btn" onclick="closeAdmin()">Close</button></div>
+      <div class="drawer-body">
+        <div class="admin-section"><h3>Brand &amp; Contact</h3><div class="form-grid">
+          <input id="admBrand" placeholder="Brand Name"><input id="admTagline" placeholder="Tagline">
+          <input id="admPhone" placeholder="WhatsApp number (919999999999)"><input id="admHeroTitle" placeholder="Hero Heading">
+        </div><textarea id="admHeroSubtitle" placeholder="Hero description" style="margin-top:8px"></textarea><button class="btn btn-sky" onclick="saveBrand()">Save Brand &amp; Hero</button></div>
+        <div class="admin-section"><h3>Add Product</h3><div class="form-grid"><input id="newName" placeholder="Product Name"><input id="newPrice" type="number" placeholder="Price"><input id="newDeposit" type="number" placeholder="Deposit" value="500"><input id="newBadge" placeholder="Badge"></div><button class="btn" style="background:#059669;color:white" onclick="addProduct()">Add Product</button><div class="admin-list" id="adminProducts"></div></div>
+        <div class="admin-section"><h3>Subscription Plans</h3><div class="form-grid"><input id="newPlanName" placeholder="Plan Name"><input id="newPlanPrice" placeholder="Price, e.g. ₹850 / month"><input id="newPlanFeatures" placeholder="Features"><input id="newPlanBadge" placeholder="Badge"></div><button class="btn" style="background:#4f46e5;color:white" onclick="addPlan()">Add Plan</button><div class="admin-list" id="adminPlans"></div></div>
+        <div class="admin-section"><h3>Delivery Areas</h3><textarea id="admAreas" placeholder="Gomti Nagar, Indira Nagar, Aliganj"></textarea><button class="btn" style="background:#0891b2;color:white" onclick="saveAreas()">Save Areas</button></div>
+        <div class="admin-section"><h3>Announcement</h3><input id="admAnnouncement" placeholder="Top bar text"><button class="btn btn-amber" onclick="saveAnnouncement()">Save Announcement</button></div>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const STORAGE="h2odrop-v1";
+    const defaults={
+      brand:"H2O Drop",tagline:"Pure RO Water • Lucknow",phone:"919999999999",
+      announcement:"Same-Day RO Water Delivery in Lucknow • ₹500 Refundable Deposit • WhatsApp to Order",
+      heroTitle:"Pure, Safe Drinking Water Delivered to Your Doorstep",
+      heroSubtitle:"Hygienic 20L sealed RO jars for homes, offices, clinics and events across Lucknow.",
+      products:[
+        {id:"p1",name:"20L RO Jar — Refill",price:40,deposit:0,badge:"Daily Use"},
+        {id:"p2",name:"20L RO Jar — New Jar",price:40,deposit:500,badge:"Refundable"},
+        {id:"p3",name:"20L Chilled RO Jar",price:50,deposit:500,badge:"Summer Special"}
+      ],
+      plans:[
+        {id:"l1",name:"Starter Home",price:"₹450 / month",badge:"Popular",features:"10 jars/month • Free delivery"},
+        {id:"l2",name:"Family Pack",price:"₹850 / month",badge:"Best Value",features:"22 jars/month • Priority delivery"},
+        {id:"l3",name:"Office & Clinic",price:"₹1,800 / month",badge:"Commercial",features:"50 jars/month • Dedicated support"}
+      ],
+      areas:["Gomti Nagar","Indira Nagar","Aliganj","Hazratganj","Mahanagar","Jankipuram","Alambagh","Vikas Nagar","Sushant Golf City"]
+    };
+    let config;
+    try { config=Object.assign({},defaults,JSON.parse(localStorage.getItem(STORAGE)||"{}")); } catch(e){ config=structuredClone(defaults); }
+    let cart=[];
+    function save(){ localStorage.setItem(STORAGE,JSON.stringify(config)); render(); }
+    function toast(msg){ const el=document.getElementById("toast"); el.textContent=msg; el.classList.add("show"); setTimeout(()=>el.classList.remove("show"),2200); }
+    function dropIcon(){return'<svg viewBox="0 0 64 64" fill="currentColor"><path d="M32 6C32 6 14 26 14 39a18 18 0 0036 0C50 26 32 6 32 6zm0 45a12 12 0 01-12-12c0-5.4 6.2-15 12-22.2C37.8 24 44 33.6 44 39a12 12 0 01-12 12z"/></svg>'}
+    function render(){
+      document.getElementById("brandName").textContent=config.brand;
+      document.getElementById("tagline").textContent=config.tagline;
+      document.getElementById("footerBrand").textContent=config.brand+" Drinking Water";
+      document.getElementById("announcement").textContent=config.announcement;
+      document.getElementById("heroTitle").textContent=config.heroTitle;
+      document.getElementById("heroSubtitle").textContent=config.heroSubtitle;
+      document.getElementById("productGrid").innerHTML=config.products.map(p=>`<article class="card product-card"><div class="product-art">${p.badge?`<span class="badge">${p.badge}</span>`:""}${dropIcon()}</div><h3>${p.name}</h3><div class="meta">${p.deposit?`₹${p.deposit} refundable jar deposit`:"For existing jar customers"}</div><div class="product-foot"><span class="price">₹${p.price}</span><button class="btn btn-sky" onclick="addToCart('${p.id}')">Add</button></div></article>`).join("");
+      document.getElementById("planGrid").innerHTML=config.plans.map((p,i)=>`<article class="card plan ${i===1?"featured":""}"><span class="pill">${p.badge||"Plan"}</span><h3>${p.name}</h3><div class="plan-price">${p.price}</div><ul><li>${p.features.replaceAll(" • ","</li><li>")}</li></ul><button class="btn" style="background:#4f46e5;color:white" onclick="planWhatsApp('${p.name}','${p.price}')">Book Plan</button></article>`).join("");
+      document.getElementById("areaList").innerHTML=config.areas.map(a=>`<span class="area">${a}</span>`).join("");
+      renderCart();
+    }
+    function addToCart(id){const p=config.products.find(x=>x.id===id);const x=cart.find(y=>y.id===id);x?x.qty++:cart.push({...p,qty:1});renderCart();toast(p.name+" added");}
+    function changeQty(id,d){const x=cart.find(y=>y.id===id);if(!x)return;x.qty+=d;if(x.qty<=0)cart=cart.filter(y=>y.id!==id);renderCart();}
+    function renderCart(){
+      document.getElementById("cartCount").textContent=cart.reduce((n,x)=>n+x.qty,0);
+      document.getElementById("cartItems").innerHTML=cart.length?cart.map(x=>`<div class="cart-row"><div><strong>${x.name}</strong><br><small>₹${x.price} × ${x.qty}${x.deposit?` + ₹${x.deposit*x.qty} deposit`:""}</small></div><div class="qty"><button onclick="changeQty('${x.id}',-1)">−</button><b>${x.qty}</b><button onclick="changeQty('${x.id}',1)">+</button></div></div>`).join(""):"<p style='text-align:center;color:#64748b;padding:40px'>Your cart is empty.</p>";
+      const sub=cart.reduce((n,x)=>n+x.price*x.qty,0),dep=cart.reduce((n,x)=>n+(x.deposit||0)*x.qty,0);
+      document.getElementById("cartSubtotal").textContent="₹"+sub;document.getElementById("cartDeposit").textContent="₹"+dep;document.getElementById("cartTotal").textContent="₹"+(sub+dep);
+    }
+    function openCart(){document.getElementById("cartDrawer").classList.add("open")}
+    function closeCart(){document.getElementById("cartDrawer").classList.remove("open")}
+    function waMessage(text){window.open("https://wa.me/"+config.phone+"?text="+encodeURIComponent(text),"_blank")}
+    function whatsappGeneral(){waMessage("Hello "+config.brand+", I want to order RO drinking water in Lucknow.")}
+    function planWhatsApp(name,price){waMessage("Hello "+config.brand+", I am interested in the "+name+" plan ("+price+")")}
+    function checkout(){if(!cart.length)return toast("Your cart is empty");const name=document.getElementById("customerName").value.trim()||"Customer",area=document.getElementById("customerArea").value.trim()||"Lucknow";const lines=cart.map(x=>"- "+x.name+" ×"+x.qty+" = ₹"+(x.price*x.qty)+(x.deposit?" (+₹"+x.deposit*x.qty+" deposit)":"")).join("\n");const sub=cart.reduce((n,x)=>n+x.price*x.qty,0),dep=cart.reduce((n,x)=>n+x.deposit*x.qty,0);waMessage("Hello "+config.brand+",\\nI want to place an order:\\n"+lines+"\\n\\nTotal: ₹"+(sub+dep)+"\\nName: "+name+"\\nArea: "+area)}
+    function openAdmin(){document.getElementById("admBrand").value=config.brand;document.getElementById("admTagline").value=config.tagline;document.getElementById("admPhone").value=config.phone;document.getElementById("admHeroTitle").value=config.heroTitle;document.getElementById("admHeroSubtitle").value=config.heroSubtitle;document.getElementById("admAreas").value=config.areas.join(", ");document.getElementById("admAnnouncement").value=config.announcement;renderAdmin();document.getElementById("adminDrawer").classList.add("open")}
+    function closeAdmin(){document.getElementById("adminDrawer").classList.remove("open")}
+    function saveBrand(){config.brand=document.getElementById("admBrand").value.trim()||config.brand;config.tagline=document.getElementById("admTagline").value.trim();config.phone=document.getElementById("admPhone").value.replace(/\D/g,"")||config.phone;config.heroTitle=document.getElementById("admHeroTitle").value.trim()||config.heroTitle;config.heroSubtitle=document.getElementById("admHeroSubtitle").value.trim();save();toast("Brand settings saved")}
+    function saveAnnouncement(){config.announcement=document.getElementById("admAnnouncement").value.trim();save();toast("Announcement saved")}
+    function saveAreas(){config.areas=document.getElementById("admAreas").value.split(",").map(x=>x.trim()).filter(Boolean);save();toast("Areas saved")}
+    function addProduct(){const name=document.getElementById("newName").value.trim();if(!name)return toast("Enter product name");config.products.push({id:"p"+Date.now(),name,price:+document.getElementById("newPrice").value||40,deposit:+document.getElementById("newDeposit").value||0,badge:document.getElementById("newBadge").value.trim()});save();renderAdmin();toast("Product added")}
+    function deleteProduct(id){config.products=config.products.filter(x=>x.id!==id);save();renderAdmin()}
+    function addPlan(){const name=document.getElementById("newPlanName").value.trim();if(!name)return toast("Enter plan name");config.plans.push({id:"l"+Date.now(),name,price:document.getElementById("newPlanPrice").value||"₹0 / month",features:document.getElementById("newPlanFeatures").value||"Regular delivery",badge:document.getElementById("newPlanBadge").value.trim()});save();renderAdmin();toast("Plan added")}
+    function deletePlan(id){config.plans=config.plans.filter(x=>x.id!==id);save();renderAdmin()}
+    function renderAdmin(){document.getElementById("adminProducts").innerHTML=config.products.map(p=>`<div class="admin-row"><span>${p.name} — ₹${p.price}</span><button class="delete" onclick="deleteProduct('${p.id}')">Delete</button></div>`).join("");document.getElementById("adminPlans").innerHTML=config.plans.map(p=>`<div class="admin-row"><span>${p.name} — ${p.price}</span><button class="delete" onclick="deletePlan('${p.id}')">Delete</button></div>`).join("")}
+    render();
+  </script>
+</body>
+</html>
